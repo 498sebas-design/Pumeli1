@@ -1,0 +1,50 @@
+{
+  "productos": [
+    { "codigo": "3010", "nombre": "MATE ACERO INOXIDABLE VIAJERO", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 3200, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3021", "nombre": "MATE ACERO INOXIDABLE VIAJERO SUMATE", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 3200, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3022", "nombre": "MATE ACERO INOXIDABLE VIAJERO SUMATE U", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 3200, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3008", "nombre": "MATE ACERO INOXIDABLE COPA", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 3550, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3043", "nombre": "MATE ACERO INOXIDABLE COPA SUMATE", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 3550, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3074", "nombre": "MATE ACERO INOXIDABLE KING | ELIZABETH/WALTER", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 3200, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3086", "nombre": "MATE ACERO INOXIDABLE KING | ROMINA", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 3200, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3032", "nombre": "MATE ACERO INOXIDABLE IMPORTADO (SIMIL STANLEY)", "categoria": "MATES", "moneda": "USD", "costoUSD": 3, "costoARS": 0, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3060", "nombre": "MATE ACERO INOXIDABLE IMPORTADO (INOVA)", "categoria": "MATES", "moneda": "USD", "costoUSD": 5.75, "costoARS": 0, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3071", "nombre": "MATE ACERO INOXIDABLE REDONDO", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 0, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3084", "nombre": "MATE TERMICO SIMIL COLORES (MARWALL)", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 5100, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3000", "nombre": "MATE CAMIONERO CLASICO VIROLA ALUMINIO", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 6500, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3001", "nombre": "MATE CAMIONERO CLASICO VIROLA ACERO INOXIDABLE", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 8000, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3055", "nombre": "MATE CAMIONERO INT. ACERO VIROLA ACERO INOXIDABLE", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 8000, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3004", "nombre": "MATE IMPERIAL CALABAZA VIROLA DE ALPACA", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 15000, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3069NAHUEL", "nombre": "MATE IMPERIAL CALABAZA VIROLA DE ACERO PREMIUM NAHUEL", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 11400, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3069WALTER", "nombre": "MATE IMPERIAL CALABAZA VIROLA DE ACERO WALTER/PP", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 10500, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3063", "nombre": "MATE IMPERIAL INT. ACERO VIROLA DE ACERO WALTER", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 7500, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3078", "nombre": "MATE IMPERIAL PLASTICO", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 7000, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3041", "nombre": "MATE MADERA ALGARROBO VIROLA DE ACERO INOXIDABLE", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 4900, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3042", "nombre": "MATE MADERA ALGARROBO VIROLA DE ACERO INOXIDABLE IMPERIAL", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 6600, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3044", "nombre": "MATE MADERA ALGARROBO VIROLA DE ALPACA IMPERIAL", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 7600, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3089", "nombre": "MATE IMPERIAL ALGARROBO LAQUEADO VIROLA Y FLEJE ACERO", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 7500, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3072", "nombre": "MATE IMPERIAL MIXTO PREMIUM NAHUEL", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 11000, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3076", "nombre": "MATE NATIVO SOLO", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 4090, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3076.nativo", "nombre": "MATE NATIVO CON CAJA Y BOMBILLA", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 5554, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3083", "nombre": "MATE IMPERIAL PVC INTERIOR CALABAZA", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 4500, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3088", "nombre": "MATE IMPERIAL PVC CROCO BASE METAL INTERIOR CALABAZA MARTINELLI", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 5000, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "3095", "nombre": "MATE IMPERIAL INTERIOR PVC MARTINELLI", "categoria": "MATES", "moneda": "ARS", "costoUSD": 0, "costoARS": 4000, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+
+    { "codigo": "4005", "nombre": "BOMBILLA RESORTE", "categoria": "BOMBILLAS", "moneda": "ARS", "costoUSD": 0, "costoARS": 220, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "4014", "nombre": "BOMBILLA ESTRIBO", "categoria": "BOMBILLAS", "moneda": "ARS", "costoUSD": 0, "costoARS": 1200, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "4002", "nombre": "BOMBILLA CHATA", "categoria": "BOMBILLAS", "moneda": "ARS", "costoUSD": 0, "costoARS": 1200, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "4000", "nombre": "BOMBILLA PICO DE LORO", "categoria": "BOMBILLAS", "moneda": "ARS", "costoUSD": 0, "costoARS": 1500, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "4004", "nombre": "BOMBILLA PICO DE LORO CUCHARA", "categoria": "BOMBILLAS", "moneda": "ARS", "costoUSD": 0, "costoARS": 1500, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "4018", "nombre": "BOMBILLA PICO DE LORO COCO", "categoria": "BOMBILLAS", "moneda": "ARS", "costoUSD": 0, "costoARS": 2300, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+
+    { "codigo": "PINTURA", "nombre": "PINTURA (componente)", "categoria": "COMPONENTES", "moneda": "ARS", "costoUSD": 0, "costoARS": 1300, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "FORRO", "nombre": "FORRO COSTURA (componente)", "categoria": "COMPONENTES", "moneda": "ARS", "costoUSD": 0, "costoARS": 2000, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "FUNDA", "nombre": "FUNDA CUERINA (componente)", "categoria": "COMPONENTES", "moneda": "ARS", "costoUSD": 0, "costoARS": 600, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+
+    { "codigo": "GRAB-LASER", "nombre": "GRABADO LASER (por unidad)", "categoria": "GRABADO", "moneda": "ARS", "costoUSD": 0, "costoARS": 800, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "PACK-BASICO", "nombre": "PACKAGING BASICO (caja + bolsa)", "categoria": "PACKAGING", "moneda": "ARS", "costoUSD": 0, "costoARS": 500, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+    { "codigo": "PACK-REGALO", "nombre": "PACKAGING REGALO (caja premium)", "categoria": "PACKAGING", "moneda": "ARS", "costoUSD": 0, "costoARS": 1200, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [] },
+
+    { "codigo": "1145", "nombre": "SET TERMO MEDIA MANIJA 1LT + MATE + BOMBILLA (COMBO ejemplo)", "categoria": "COMBOS", "moneda": "ARS", "costoUSD": 0, "costoARS": 0, "tipoPeso": "", "alto": 0, "ancho": 0, "prof": 0, "componentes": [ { "codigo": "3076", "cantidad": 1 }, { "codigo": "4000", "cantidad": 1 } ] }
+  ]
+}
